@@ -8,8 +8,8 @@ export const metadata: Metadata = {
 
 const credentials = [
   { value: '$850M+', label: 'Career Sales Volume' },
-  { value: '20+', label: 'Years as Broker' },
-  { value: '1981', label: 'Family in Vail RE' },
+  { value: '25+', label: 'Years as Broker' },
+  { value: '1978', label: 'In the Vail Valley' },
   { value: '#93', label: 'CO Small Teams 2023' },
 ];
 
@@ -22,7 +22,8 @@ export default function About() {
         <div style={{ position: 'relative', maxWidth: 1280, margin: '0 auto' }}>
           <span className="section-label">About</span>
           <h1 className="font-serif" style={{ fontSize: 'clamp(2rem, 4vw, 3.2rem)', fontWeight: 600, color: 'var(--cream)', lineHeight: 1.2, maxWidth: 640 }}>
-            Three generations.<br />One valley.<br />
+            Nearly three decades in real estate.<br />
+            A family rooted in the valley since &apos;78.<br />
             <span style={{ color: 'var(--gold)' }}>One name you can trust.</span>
           </h1>
         </div>
@@ -33,14 +34,14 @@ export default function About() {
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 420px', gap: 80, alignItems: 'start' }} className="story-grid">
           <div>
             <p style={{ fontSize: '1.1rem', lineHeight: 1.85, marginBottom: 24, fontFamily: 'Playfair Display, serif', fontStyle: 'italic', color: 'var(--navy)' }}>
-              &ldquo;My family has been selling real estate in the Vail Valley since 1981 — before most of today&apos;s luxury developments existed.&rdquo;
+              &ldquo;My family has been here since the late seventies. My wife and I raised our kids here. This isn&apos;t a market I moved to — it&apos;s home.&rdquo;
             </p>
             <div className="gold-line" />
             <p style={{ fontSize: '0.95rem', lineHeight: 1.85, color: 'var(--text)', marginBottom: 20 }}>
-              When Rod Slifer became Vail&apos;s first real estate broker in the early days of the resort, the Tyler family wasn&apos;t far behind. For over four decades, the Tyler name has been synonymous with Vail Valley real estate — a legacy built not on transactions, but on relationships.
+              John Tyler is one of the Vail Valley&apos;s most experienced independent brokers — with nearly 25 years as a licensed broker and a family connection to the valley stretching back to the late 1970s. His mother settled here when Vail was still a young mountain town. He and his wife have raised their children in the same valley he grew up in. That depth of roots is rare in any resort market.
             </p>
             <p style={{ fontSize: '0.95rem', lineHeight: 1.85, color: 'var(--text)', marginBottom: 20 }}>
-              John Tyler grew up in the valley, skied these mountains before the crowds arrived, and watched this community evolve from a regional ski destination into one of the world&apos;s premier luxury real estate markets. That perspective — earned over a lifetime, not a career — is what sets John apart from every agent who moved here to sell it.
+              John watched this community evolve from a regional ski destination into one of the world&apos;s premier luxury real estate markets. He&apos;s seen multiple market cycles, represented buyers and sellers through every condition, and built a network of relationships that spans the entire valley. That perspective — earned over generations, not just a career — is what distinguishes him from agents who relocated here to sell it.
             </p>
             <p style={{ fontSize: '0.95rem', lineHeight: 1.85, color: 'var(--text)', marginBottom: 20 }}>
               With over $850M in career sales volume and more than 20 years as a licensed broker, John has handled some of the valley&apos;s most significant transactions. As Branch Manager of Slifer Smith &amp; Frampton&apos;s flagship Vail Bridge Street office — the most storied real estate address in the valley — he operates at the highest level of the market every single day.

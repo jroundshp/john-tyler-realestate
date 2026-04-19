@@ -2,18 +2,18 @@ import Link from 'next/link';
 
 const stats = [
   { value: '$850M+', label: 'Career Sales Volume' },
-  { value: '20+', label: 'Years in Vail Valley' },
-  { value: '3rd Gen', label: 'Vail Native Family' },
+  { value: '48+', label: 'Years in the Vail Valley' },
+  { value: '25+', label: 'Years Serving Real Estate' },
   { value: '#93', label: 'CO Small Teams 2023' },
 ];
 
 const neighborhoods = [
-  { name: 'Vail Village', desc: 'World-class ski access, alpine luxury, and the iconic pedestrian village.', slug: 'vail-village', img: '1551524559-8af4e6624178' },
-  { name: 'Lionshead', desc: 'Modern mountain living with gondola access and vibrant dining.', slug: 'lionshead', img: '1506905925346-21bda4d32df4' },
-  { name: 'Beaver Creek', desc: 'Refined privacy, ski-in/ski-out estates, and unmatched exclusivity.', slug: 'beaver-creek', img: '1478827536114-da961b7f86d2' },
-  { name: 'Bachelor Gulch', desc: 'Secluded luxury with direct ski access to Beaver Creek Mountain.', slug: 'bachelor-gulch', img: '1531971589569-0d9370cbe1e5' },
-  { name: 'EagleVail', desc: 'Valley-floor living with mountain access and year-round outdoor lifestyle.', slug: 'eaglevail', img: '1564069114553-7215e1ff1890' },
-  { name: 'East Vail', desc: 'Quiet enclave with dramatic Gore Range views and trail access.', slug: 'east-vail', img: '1544550581-5f7ceaf7f992' },
+  { name: 'Vail', desc: 'World-class skiing, iconic alpine village, and the heart of the valley.', slug: 'vail', img: '63SRrsiWFYk' },
+  { name: 'East Vail', desc: 'Dramatic Gore Range views, trail access, and a quieter side of the valley.', slug: 'east-vail', img: 'DumeSMuXgao' },
+  { name: 'West Vail', desc: 'Residential living with easy mountain access and more square footage per dollar.', slug: 'west-vail', img: '1506905925346-21bda4d32df4' },
+  { name: 'EagleVail', desc: 'Valley-floor community living with golf, trails, and year-round outdoor lifestyle.', slug: 'eaglevail', img: '1531971589569-0d9370cbe1e5' },
+  { name: 'Avon', desc: 'Gateway to Beaver Creek with a growing downtown and strong investment appeal.', slug: 'avon', img: '1564069114553-7215e1ff1890' },
+  { name: 'Edwards', desc: 'Full-time residential hub with community feel and easy valley access.', slug: 'edwards', img: '1544550581-5f7ceaf7f992' },
 ];
 
 const testimonials = [
@@ -43,15 +43,15 @@ export default function Home() {
         <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(135deg, rgba(10,22,40,0.95) 0%, rgba(10,22,40,0.75) 100%)' }} />
         <div style={{ position: 'relative', maxWidth: 1280, margin: '0 auto', padding: '80px 32px', width: '100%' }}>
           <div style={{ maxWidth: 680 }}>
-            <span className="section-label">Vail Valley · Since 1981</span>
+            <span className="section-label">Vail Valley · Since 1978</span>
             <h1 className="font-serif" style={{ fontSize: 'clamp(2.4rem, 5vw, 3.8rem)', fontWeight: 600, color: 'var(--cream)', lineHeight: 1.18, marginBottom: 24 }}>
-              Three generations.<br />
-              One commitment<br />
-              <span style={{ color: 'var(--gold)' }}>to the Vail Valley.</span>
+              Nearly three decades<br />
+              serving the Vail Valley.<br />
+              <span style={{ color: 'var(--gold)' }}>The valley is home.</span>
             </h1>
             <div className="gold-line" />
             <p style={{ fontSize: '1.05rem', color: 'var(--stone-light)', lineHeight: 1.75, marginBottom: 40, maxWidth: 520 }}>
-              John Tyler is the Vail Valley's most tenured independent broker — Branch Manager at Slifer Smith & Frampton's flagship Bridge Street office, with $850M+ in career sales and a family legacy in Vail real estate dating to 1981.
+              John Tyler is one of the Vail Valley&apos;s most experienced independent brokers — Branch Manager at Slifer Smith &amp; Frampton&apos;s flagship Bridge Street office. His family has called this valley home since the late seventies. He and his wife have raised their children here. $850M+ in career sales.
             </p>
             <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap' }}>
               <Link href="/properties/search" className="btn-primary">Search Listings</Link>
@@ -109,11 +109,11 @@ export default function Home() {
             <span className="section-label">03 — About John Tyler</span>
             <h2 className="font-serif" style={{ fontSize: 'clamp(1.8rem, 3vw, 2.6rem)', fontWeight: 500, color: 'var(--cream)', lineHeight: 1.25, marginBottom: 24 }}>
               The Vail Valley is not just where I work.{' '}
-              <span style={{ color: 'var(--gold)', fontStyle: 'italic' }}>It&apos;s where I&apos;m from.</span>
+              <span style={{ color: 'var(--gold)', fontStyle: 'italic' }}>It&apos;s where I live.</span>
             </h2>
             <div className="gold-line" />
             <p style={{ fontSize: '0.92rem', color: 'var(--stone-light)', lineHeight: 1.8, marginBottom: 16 }}>
-              My family has been selling real estate in the Vail Valley since 1981 — before most of today&apos;s luxury developments existed. I grew up here, raised a family here, and have spent over two decades as one of the valley&apos;s top-producing brokers.
+              I&apos;ve been in the Vail Valley for over 45 years and have spent more than two decades as one of its top-producing brokers. This isn&apos;t a market I moved to — it&apos;s the place I call home, and that perspective shapes every transaction I take on.
             </p>
             <p style={{ fontSize: '0.92rem', color: 'var(--stone-light)', lineHeight: 1.8, marginBottom: 32 }}>
               As Branch Manager of Slifer Smith &amp; Frampton&apos;s flagship Vail Bridge Street office, I work at the intersection of deep local knowledge and institutional resources — giving buyers and sellers an advantage that no outside firm can match.
